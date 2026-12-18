@@ -1,0 +1,13 @@
+{
+  "name": "mt2-labexam",
+  "version": "1.0.0",
+  "description": "Campus Canteen Ordering Application",
+  "main": "expressApp.js",
+  "type": "module",
+  "scripts": {
+    "start": "node expressApp.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
